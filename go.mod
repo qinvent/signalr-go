@@ -1,6 +1,6 @@
 module github.com/qinvent/signalr-go
 
-go 1.17
+go 1.24
 
 require (
 	github.com/alexsasharegan/dotenv v0.0.0-20171113213728-090a4d1b5d42
@@ -12,8 +12,8 @@ require (
 
 require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
-	github.com/klauspost/compress v1.10.3 // indirect
+	github.com/klauspost/compress v1.18.7 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	github.com/stretchr/objx v0.1.0 // indirect
-	gopkg.in/yaml.v3 v3.0.0-20200313102051-9f266ea9e77c // indirect
+	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
